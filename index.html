@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Star Office · 차차 비서실</title>
+  <meta name="description" content="Star님 전용 비서실 — 오하우, 강점·코칭, AI·콘텐츠, 가족·일정, 정기결제 5개 파트를 한 지도에서." />
+  <meta name="theme-color" content="#f7efdf" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="canvas">
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="badge" aria-hidden="true">차</div>
+          <div class="brand-text">
+            <h1>Star Office</h1>
+            <p>차차 비서실 · 5개 파트 가동 중</p>
+          </div>
+        </div>
+        <div class="snap" id="snap"><span class="snap-dot"></span><span class="snap-text">SNAPSHOT · 11.29</span></div>
+      </header>
+
+      <nav class="tabs" id="tabs" role="tablist" aria-label="파트 이동"></nav>
+
+      <main id="view" class="view" tabindex="-1"></main>
+
+      <footer class="foot">
+        <span>차차가 매일 아침 최신 현황으로 업데이트해요</span>
+        <span class="foot-date" id="footDate">2026.11.29</span>
+      </footer>
+    </div>
+  </div>
+
+  <noscript><p class="noscript">자바스크립트를 켜 주시면 비서실이 열려요.</p></noscript>
+  <script src="app.js"></script>
+</body>
+</html>
