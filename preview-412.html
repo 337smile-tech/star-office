@@ -15,9 +15,15 @@
 <body>
 <div class="wrap">
   <figure>
-    <figcaption>412 × 1400</figcaption>
-    <iframe src="./index.html" width="412" height="1400" title="Star Office 412px"></iframe>
+    <figcaption id="cap">412 × 1400</figcaption>
+    <iframe id="frame" width="412" height="1400" title="Star Office 412px"></iframe>
   </figure>
 </div>
+<script>
+  var hash = location.hash || "";
+  var frame = document.getElementById("frame");
+  frame.src = "./index.html" + hash;
+  document.getElementById("cap").textContent = "412 × 1400 · " + (hash || "#/office");
+</script>
 </body>
 </html>
