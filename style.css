@@ -82,7 +82,7 @@ body::after {
 
 .brand { display: flex; align-items: center; gap: 11px; min-width: 0; }
 
-.badge {
+.logo-mark {
   width: 42px;
   height: 42px;
   flex: 0 0 auto;
