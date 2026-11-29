@@ -253,6 +253,7 @@ body::after {
 .ws h2 {
   position: relative;
   margin: 9px 0 6px;
+  text-wrap: balance;
   font-size: 19px;
   line-height: 1.44;
   font-weight: 800;
