@@ -27,6 +27,13 @@
     return (part.cards || []).some(function (c) { return c.tone === "urgent"; });
   }
 
+  /* 체크 상태 키: 항목 순서가 바뀌거나 문구가 바뀌면 예전 체크가 따라붙지 않도록 문구 기준 */
+  function checkKey(part, text) {
+    var h = 0;
+    for (var i = 0; i < text.length; i++) h = (h * 31 + text.charCodeAt(i)) | 0;
+    return TABS_OWNER + "." + part.id + "." + (h >>> 0).toString(36);
+  }
+
   /* ---------- tabs ---------- */
   function renderTabs() {
     tabsEl.innerHTML = "";
@@ -194,7 +201,7 @@
         var row = el("label", "checkrow");
         var input = el("input");
         input.type = "checkbox";
-        input.dataset.key = TABS_OWNER + "." + part.id + "." + i;
+        input.dataset.key = checkKey(part, text);
         input.checked = load(input.dataset.key) === "1";
         input.addEventListener("change", function () {
           store(input.dataset.key, input.checked ? "1" : "0");
